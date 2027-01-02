@@ -64,3 +64,23 @@ Project developed as part of the Unisys Innovation Program 2027.
 ---
 
 *This project is currently under development. Features and implementation details may evolve as we work on
+
+
+## Project Presentation
+
+Our proposal for the Unisys Innovation Program 2027 is available here:
+
+- [Project Pitch Deck (PDF)](ALMOST_UIP_2027_Pitch_Deck.pdf)
+- [Editable Pitch Deck (PPTX)](ALMOST_UIP_2027_Pitch_Deck.pptx)
+
+## Current Progress
+
+- [x] Project idea and problem identification
+- [x] Project abstract
+- [x] Initial pitch deck
+- [ ] Near-miss detection prototype
+- [ ] Safety analytics dashboard
+- [ ] What-If simulation
+- [ ] Final testing and demonstration
+
+**Project Status:** Initial Development Stage
