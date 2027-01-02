@@ -73,3 +73,36 @@ incident storage and a basic safety simulation.
 ## 8. Current Status
 
 Dataset selection and testing strategy in progress.
+
+
+## 9. Selected Initial Dataset
+
+Primary dataset:
+NVIDIA PhysicalAI SDG-Warehouse.
+
+Source:
+https://huggingface.co/datasets/nvidia/PhysicalAI-WorldModel-Synthetic-Warehouse-Operations-Scenes
+
+Selected scenario:
+Forklift-Human Near-Miss.
+
+Purpose:
+- Test worker and forklift detection.
+- Analyse pedestrian-forklift interactions.
+- Study near-miss scenarios.
+- Evaluate risk analysis logic.
+
+Dataset type:
+Synthetic warehouse video.
+
+Important limitation:
+Synthetic results will not be treated as proof
+of real-world safety performance.
+
+A separate real-world validation set will
+be investigated.
+
+Dataset licence:
+OpenMDW 1.1. Check the applicable terms before
+redistributing any dataset files.
+
